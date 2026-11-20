@@ -42,7 +42,7 @@ My work is featured in the _American Political Science Review_ and has been supp
 {% bibliography --query @*[keywords=publication] %}
 </div>
 
-#### Book
+#### Monograph
 
 <div class="publications">
 {% bibliography --query @*[keywords=book] %}
