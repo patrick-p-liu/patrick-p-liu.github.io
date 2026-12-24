@@ -242,9 +242,11 @@ ul.task-list input[type="checkbox"] {
   flex-shrink: 0;
 
   .profile-image-wrapper {
-    width: 302px;
+    // Portrait crop, slightly zoomed in on the source photo
+    width: 245px;
+    max-width: 100%;
     height: auto;
-    aspect-ratio: 2860 / 2086;
+    aspect-ratio: 245 / 285;
     overflow: hidden;
     border-radius: 0.25rem;
     margin-bottom: 0.85rem;
@@ -255,7 +257,9 @@ ul.task-list input[type="checkbox"] {
       width: 100% !important;
       height: 100% !important;
       object-fit: cover;
-      object-position: center center;
+      object-position: 50% 38%;
+      transform: scale(1.06);
+      transform-origin: 50% 40%;
       margin: 0;
       padding: 0;
     }
@@ -266,7 +270,7 @@ ul.task-list input[type="checkbox"] {
   }
 
   .more-info {
-    width: 307px;
+    width: 250px;
 
     p {
       display: block;
@@ -277,21 +281,10 @@ ul.task-list input[type="checkbox"] {
 @media (max-width: 575px) {
   .about-header {
     flex-direction: column;
+    gap: 3.5rem; // space between the contact block and the intro text
   }
 
   .profile.profile-side {
-    .profile-image-wrapper {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 2860 / 2086;
-
-      img,
-      picture,
-      figure {
-        object-position: center center;
-      }
-    }
-
     .more-info {
       width: 100%;
     }
