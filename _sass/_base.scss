@@ -257,11 +257,16 @@ ul.task-list input[type="checkbox"] {
       width: 100% !important;
       height: 100% !important;
       object-fit: cover;
-      object-position: 50% 38%;
-      transform: scale(1.06);
-      transform-origin: 50% 40%;
+      object-position: 48% 40%;
+      transform: scale(1.23);
+      transform-origin: 48% 38%;
       margin: 0;
       padding: 0;
+      // Not selectable, draggable, or right-click saveable
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-user-drag: none;
+      pointer-events: none;
     }
 
     picture {
@@ -281,10 +286,24 @@ ul.task-list input[type="checkbox"] {
 @media (max-width: 575px) {
   .about-header {
     flex-direction: column;
-    gap: 3.5rem; // space between the contact block and the intro text
+    gap: 1.625rem; // space between the contact block and the intro text
   }
 
   .profile.profile-side {
+    // Full-width landscape crop of the same photo on narrow screens
+    .profile-image-wrapper {
+      width: 100%;
+      aspect-ratio: 345 / 232;
+
+      img,
+      picture,
+      figure {
+        object-position: 50% 37%;
+        transform: scale(1.05);
+        transform-origin: 50% 38%;
+      }
+    }
+
     .more-info {
       width: 100%;
     }
@@ -323,7 +342,7 @@ ul.task-list input[type="checkbox"] {
   }
 
   .about-text {
-    padding-top: 0.875rem;
+    padding-top: 50px; // intro starts ~25% down the profile photo
   }
 }
 
@@ -800,6 +819,15 @@ footer.sticky-bottom {
 
 // Publications
 
+// Publication text sizes (1rem = 16px)
+$pub-heading-size: 1.25rem; // section headings such as "Published Articles"
+$pub-entry-size: 0.9375rem; // title, coauthors, journal line
+$pub-abstract-size: 0.8125rem; // "Abstract" toggle and abstract text
+
+.about-text h4 {
+  font-size: $pub-heading-size;
+}
+
 .publications {
   margin-top: 0.5rem;
 
@@ -835,6 +863,7 @@ footer.sticky-bottom {
     li {
       margin-bottom: 1rem;
       padding-left: 0.5rem;
+      font-size: $pub-entry-size;
 
       .title-line {
         .title-link {
@@ -864,7 +893,7 @@ footer.sticky-bottom {
       }
 
       .dissertation-note {
-        font-size: 0.875rem;
+        font-size: $pub-abstract-size;
         margin-top: 0.15rem;
       }
 
@@ -937,7 +966,7 @@ footer.sticky-bottom {
 
         summary {
           cursor: pointer;
-          font-size: 0.875rem;
+          font-size: $pub-abstract-size;
           color: var(--global-text-color);
           list-style: none;
           display: flex;
@@ -980,7 +1009,7 @@ footer.sticky-bottom {
         }
 
         p {
-          font-size: 0.875rem;
+          font-size: $pub-abstract-size;
           line-height: 1.4em;
           text-align: justify;
           margin: 0.5rem 0;

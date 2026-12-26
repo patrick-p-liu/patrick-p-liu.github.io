@@ -29,14 +29,13 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a PhD candidate in political science at Columbia University. My work aims to understand how and why political attitudes undergo lasting change.
-
-My current research centers on (i) a synthesis of theoretical explanations and empirical evidence for persistence over time in belief and attitude change, and (ii) understanding if and when personal policy experiences shape party evaluations and electoral behavior. This includes evaluating the policy feedback effects of Biden-era student loan forgiveness and its impact on borrowers' 2024 election behavior. My published papers use novel experimental designs—leveraging large language models to tailor stimuli and outcomes on-the-fly—to reevaluate canonical theories in public opinion and political psychology and to assess the persuasive returns from personalization. Other research interests include social influence, partisan identity, and voter responses to democratic backsliding.
+I am a PhD candidate in political science at Columbia University. My research is focused on political persuasion, voter behavior, and social influence.
+<!-- DO NOT DELETE THIS COMMENTED DRAFT TEXT: My work aims to understand how and why political attitudes undergo lasting change. My current research centers on (i) a synthesis of theoretical explanations and empirical evidence for persistence over time in belief and attitude change, and (ii) understanding if and when personal policy experiences shape party evaluations and electoral behavior. This includes evaluating the policy feedback effects of Biden-era student loan forgiveness and its impact on borrowers' 2024 election behavior. My published papers use novel experimental designs—leveraging large language models to tailor stimuli and outcomes on-the-fly—to reevaluate canonical theories in public opinion and political psychology and to assess the persuasive returns from personalization. Other research interests include social influence, partisan identity, and voter responses to democratic backsliding. -->
 
 My work is featured in the _American Political Science Review_ and has been supported by the Rapoport Family Foundation, the Columbia Center for Political Economy, the Civic Health and Institutions Project, the Institute for Humane Studies, the Columbia Experimental Laboratory for Social Sciences, and the Office of the Provost.
 
 
-#### Peer-Reviewed Articles
+#### Published Articles
 
 <div class="publications">
 {% bibliography --query @*[keywords=publication] %}
